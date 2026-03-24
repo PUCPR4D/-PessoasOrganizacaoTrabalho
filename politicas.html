@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Infográfico inclusão</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  width: 700px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+.sub {
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  position: relative;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+  font-size: 14px;
+  color: #444;
+}
+
+.card.active .content {
+  max-height: 150px;
+  margin-top: 10px;
+}
+
+.footer {
+  margin-top: 25px;
+  font-weight: bold;
+  color: #333;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Políticas e práticas de inclusão</h1>
+  <div class="sub">Ações estruturadas + consistência</div>
+
+  <div class="grid">
+
+    <div class="card" onclick="toggle(this)">
+      <div class="icon">👥</div>
+      <strong>Ações Afirmativas</strong>
+      <div class="content">
+        Equidade<br>
+        Representatividade<br>
+        Oportunidades
+      </div>
+    </div>
+
+    <div class="card" onclick="toggle(this)">
+      <div class="icon">🧠</div>
+      <strong>Formação</strong>
+      <div class="content">
+        Treinamentos<br>
+        Combate a vieses<br>
+        Cultura de respeito
+      </div>
+    </div>
+
+    <div class="card" onclick="toggle(this)">
+      <div class="icon">⭐</div>
+      <strong>Liderança</strong>
+      <div class="content">
+        Escuta ativa<br>
+        Valorização de vozes<br>
+        Segurança psicológica
+      </div>
+    </div>
+
+    <div class="card" onclick="toggle(this)">
+      <div class="icon">📢</div>
+      <strong>Comunicação</strong>
+      <div class="content">
+        Narrativas coerentes<br>
+        Canais de escuta<br>
+        Representatividade
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    ✔ Justiça • ✔ Equidade • ✔ Cultura inclusiva
+  </div>
+
+</div>
+
+<script>
+function toggle(card) {
+  card.classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
