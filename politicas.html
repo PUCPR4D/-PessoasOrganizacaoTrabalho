@@ -2,56 +2,88 @@
 <html lang="pt-br">
 <head>
 <meta charset="UTF-8">
-<title>Infográfico inclusão</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Políticas e Práticas de Inclusão</title>
 
 <style>
 body {
-  font-family: Arial, sans-serif;
-  background: #f4f6f8;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #fff5f8, #ffffff);
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  min-height: 100vh;
   margin: 0;
+  padding: 20px;
 }
 
 .container {
-  width: 700px;
+  width: 750px;
+  max-width: 100%;
   text-align: center;
+  background: white;
+  border-radius: 20px;
+  padding: 0 30px 30px;
+  box-shadow: 0 10px 30px rgba(138, 5, 56, 0.15);
+  overflow: hidden;
+}
+
+.header {
+  background: linear-gradient(90deg, #8A0538, #FF0040);
+  color: white;
+  padding: 25px;
+  margin: 0 -30px 25px;
 }
 
 h1 {
-  margin-bottom: 10px;
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
 }
 
 .sub {
-  margin-bottom: 30px;
-  color: #555;
+  margin-top: 8px;
+  font-size: 15px;
+  color: rgba(255,255,255,0.9);
 }
 
 .grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 15px;
+  gap: 18px;
 }
 
 .card {
-  background: white;
-  border-radius: 12px;
-  padding: 20px;
+  background: linear-gradient(135deg, #8A0538, #DB5284);
+  color: white;
+  border-radius: 16px;
+  padding: 22px;
   cursor: pointer;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-  transition: 0.3s;
-  position: relative;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(138, 5, 56, 0.2);
 }
 
 .card:hover {
-  transform: scale(1.03);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(138, 5, 56, 0.3);
 }
 
 .icon {
-  font-size: 30px;
-  margin-bottom: 10px;
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 12px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+.card strong {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 5px;
 }
 
 .content {
@@ -59,18 +91,26 @@ h1 {
   overflow: hidden;
   transition: max-height 0.4s ease;
   font-size: 14px;
-  color: #444;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.95);
+}
+
+.card.active {
+  background: linear-gradient(135deg, #FF0040, #DB5284);
 }
 
 .card.active .content {
-  max-height: 150px;
-  margin-top: 10px;
+  max-height: 180px;
+  margin-top: 12px;
 }
 
 .footer {
-  margin-top: 25px;
-  font-weight: bold;
-  color: #333;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 2px solid #DB5284;
+  color: #8A0538;
+  font-weight: 600;
+  font-size: 15px;
 }
 </style>
 </head>
@@ -78,14 +118,17 @@ h1 {
 <body>
 
 <div class="container">
-  <h1>Políticas e práticas de inclusão</h1>
-  <div class="sub">Ações estruturadas + consistência</div>
+
+  <div class="header">
+    <h1>Políticas e práticas de inclusão</h1>
+    <div class="sub">Ações estruturadas + consistência</div>
+  </div>
 
   <div class="grid">
 
     <div class="card" onclick="toggle(this)">
       <div class="icon">👥</div>
-      <strong>Ações Afirmativas</strong>
+      <strong>Ações afirmativas</strong>
       <div class="content">
         Equidade<br>
         Representatividade<br>
@@ -126,7 +169,7 @@ h1 {
   </div>
 
   <div class="footer">
-    ✔ Justiça • ✔ Equidade • ✔ Cultura inclusiva
+    ✔ Justiça &nbsp;&bull;&nbsp; ✔ Equidade &nbsp;&bull;&nbsp; ✔ Cultura inclusiva
   </div>
 
 </div>
